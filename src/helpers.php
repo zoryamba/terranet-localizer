@@ -41,10 +41,10 @@ namespace localizer {
      * Localizer router helper
      *
      * @param         $attributes
-     * @param Closure $callback
+     * @param Closure|null $callback
      * @throws InvalidArgumentException
      */
-    function group($attributes, Closure $callback = null)
+    function group($attributes, ?Closure $callback = null)
     {
         Route::group($attributes, $callback);
 

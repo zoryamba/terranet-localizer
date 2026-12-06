@@ -128,7 +128,7 @@ class RequestResolver implements Resolver
      */
     public function assemble($iso, $url = null)
     {
-        $url = rtrim($url, '/');
+        $url = rtrim((string) $url, '/');
         $locales = locales()->map->iso6391()->all();
         $default = getDefault()->iso6391();
 
